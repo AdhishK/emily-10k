@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emily 10K Days</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="scene-canvas" aria-hidden="true"></canvas>
+    <aside id="debug-panel" aria-label="Boids debug controls">
+      <h2>Boids Debug</h2>
+      <label for="separation-input">Separation <span id="separation-value"></span></label>
+      <input id="separation-input" type="range" min="0" max="0.5" step="0.001" />
+      <label for="alignment-input">Alignment <span id="alignment-value"></span></label>
+      <input id="alignment-input" type="range" min="0" max="0.25" step="0.001" />
+      <label for="cohesion-input">Cohesion <span id="cohesion-value"></span></label>
+      <input id="cohesion-input" type="range" min="0" max="0.2" step="0.001" />
+    </aside>
+    <main class="overlay">
+      <h1 id="scene-title"></h1>
+      <p id="scene-subtitle"></p>
+      <p id="scene-hint"></p>
+    </main>
+    <script src="./main.js"></script>
+  </body>
+</html>
